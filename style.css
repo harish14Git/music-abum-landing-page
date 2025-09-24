@@ -1,0 +1,208 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, sans-serif;
+  background: #121212;
+  color: #eee;
+  line-height: 1.5;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin:auto;
+}
+
+/* Navbar */
+.navbar {
+  background: #1f1f1f;
+  padding: 10px 0;
+}
+.navbar .container {
+  display: flex;
+   justify-content: space-between;
+  align-items: center; 
+}
+.logo {
+  font-size: 1.9rem;
+  color: #ff66cc;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 27px;
+}
+.nav-links a {
+   color: #eee;
+  text-decoration: none; 
+}
+.nav-links a:hover {
+  color: #ff66cc;
+}
+
+/* Intro Section */
+.intro {
+  padding: 40px 0;
+  text-align: center;
+}
+.intro-content {
+   display: flex; 
+   flex-direction: column; 
+  align-items: center;
+}
+.album-cover {
+  width: 220px;
+  height: 220px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.intro-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px; 
+  color: #ff66cc;
+}
+.intro-text p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+.buttons {
+  display: flex; 
+  gap: 15px;
+}
+.btn, .btn-outline {
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn {
+  background: #ff66cc;
+  color: #fff;
+}
+.btn:hover {
+  background: #4f494d;
+}
+.btn-outline {
+  border: 2px solid #ff66cc;
+  color: #ff66cc;
+}
+.btn-outline:hover {
+  background: #ff66cc;
+  color: #121212;
+}
+
+/* Dummy Search Bar */
+.search-container {
+  text-align: center;
+  margin: 20px 0;
+}
+.search-container input {
+  padding: 10px;
+  width: 350px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1.23rem;
+}
+.search-container button {
+  padding: 10px 15px;
+  border: none; 
+  border-radius: 6px;
+  background: #ff66cc;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  
+}
+.search-container button:hover {
+  background: #c4b5c0;
+}
+
+/* Tracklist */
+.tracklist {
+  padding: 40px 0;
+}
+.tracklist h2 {
+  text-align: center;
+  font-size: 2.1rem;
+  margin-bottom: 20px;
+  color: #ff66cc;
+}
+.song-card {
+  background: #2a2a2a;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+  text-align: center;
+   display: flex;
+} 
+.song-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.song-card h3 {
+  margin: 10px 0;
+  color: #ff66cc;
+}
+.song-card audio, .song-card iframe {
+  margin-top: 10px;
+}
+
+/* Login Section */
+.login {
+  padding: 40px 0;
+}
+.login h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ff66cc;
+}
+.login form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.login input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.login button {
+  padding: 10px;
+  background: #ff66cc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login button:hover {
+  background: #cc33aa;
+}
+.signup-text {
+  text-align: center;
+  margin-top: 10px;
+}
+.signup-text a {
+  color: #ff66cc;
+}
+
+/* Footer */
+footer {
+  background: #1f1f1f;
+  padding: 20px 0;
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+}
